@@ -20,4 +20,16 @@
 | ------- |
 | [0344-reverse-string](https://github.com/Geetha2007/java/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Geetha2007/java/tree/master/0557-reverse-words-in-a-string-iii) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Geetha2007/java/tree/master/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Geetha2007/java/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Geetha2007/java/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

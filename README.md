@@ -18,6 +18,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Geetha2007/java/tree/master/0027-remove-element) |
 | [0344-reverse-string](https://github.com/Geetha2007/java/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Geetha2007/java/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Math
@@ -42,5 +43,6 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Geetha2007/java/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Geetha2007/java/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->

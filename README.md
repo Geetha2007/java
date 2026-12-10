@@ -24,6 +24,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Geetha2007/java/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Geetha2007/java/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Geetha2007/java/tree/master/0069-sqrtx) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Geetha2007/java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Binary Search
@@ -38,4 +39,8 @@
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Geetha2007/java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Geetha2007/java/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->

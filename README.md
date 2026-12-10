@@ -23,6 +23,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Geetha2007/java/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Geetha2007/java/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |
